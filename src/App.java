@@ -1,5 +1,6 @@
 public class App {
     public static void main(String[] args) throws Exception {
+        
         System.out.println("--- Skolprogrammet startar ---");
 
         // 1. Skapa en array av basklass-typen Anställd (Polymorfism)
@@ -23,4 +24,5 @@ public class App {
             System.out.println("----------------------------------------");
         }
     }
+
 }

@@ -7,16 +7,17 @@ public class Personal {
     this.Månadslön = Månadslön;
     }
 
-    public void getNamn(){
-        IO.println(namn);
+    public String getNamn(){
+       return namn;
     }
 
-    public void getMånadslön(){
-        System.out.println(Månadslön);
+    public int getMånadslön(){
+        return Månadslön;
     }
 
     public void setMånadslön(int Månadslön){
-        setMånadslön(Månadslön);
+        this.Månadslön = Månadslön;
+        
     }
 
     public void arbeta(){
@@ -24,5 +25,6 @@ public class Personal {
     }
 
 
-
 }
+
+

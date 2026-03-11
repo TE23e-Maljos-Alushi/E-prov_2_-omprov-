@@ -8,9 +8,10 @@ public class Principal extends Personal {
         this.Skola = Skola;
     }
 
-    public void arbeta(String arbete){
+    @Override
+    public void arbeta(){
             
-      IO.println(namn + "styr över" + Skola);  
+      IO.println(namn + " styr över " + Skola);  
 
     }
 }

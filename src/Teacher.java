@@ -9,17 +9,17 @@ public class Teacher extends Personal{
     }
     
     public void add_klass(){
-        this.antal_klasser = antal_klasser;
-        System.out.println(antal_klasser + 1);
+        antal_klasser ++;
     }
 
     public void remove_klass(){
           
     }
 
-    public void arbeta(String arbete){
+    @Override
+    public void arbeta(){
             
-        IO.println(namn + "undervisar i" + ämne + "med" + antal_klasser + "antal klasser");  
+        IO.println(namn + " undervisar i "  + ämne +  " med " +  antal_klasser + " antal klasser");  
       }
   
 }
